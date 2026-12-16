@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Night Mail Twins — 72 sacks, 864 slips, name the sorter</title>
+<link rel="stylesheet" href="src/style.css"></head>
+<body>
+<header>
+  <div class="brand">THE NIGHT MAIL TWINS</div>
+  <div class="big"><span id="sacks">72 SACKS</span> · <span id="slips">864 SLIPS</span> · <span id="kinds">12 KINDS</span></div>
+  <div class="hud"><span id="plate">SACK 1/72</span><span id="found">0/12 STAMPED</span><span id="score">SCORE 0</span><span id="clock">TRAIN 04:59</span></div>
+</header>
+<main>
+  <section class="panels">
+    <div class="panel"><label id="labA">SORTING HALL — AS SEALED</label><canvas id="cvA" width="520" height="520"></canvas></div>
+    <div class="vs">VS</div>
+    <div class="panel"><label id="labB">THE TWIN — AFTER THE SORTER</label><canvas id="cvB" width="520" height="520"></canvas></div>
+  </section>
+  <aside>
+    <h2>EVIDENCE LEDGER</h2><ol id="ledger"><li class="dim">Stamp a slip on either twin. Every stamp writes its kind, its sack, and the sorter's own words.</li></ol>
+    <h2>NAME THE SORTER <small>(correct +400)</small></h2><div id="suspects"></div>
+    <div class="tools">
+      <button id="hint">HINT −40</button><button id="loupeBtn">BRASS LOUPE 2.4×</button><button id="next">NEXT SACK ▸</button>
+    </div>
+    <p id="msg">One of eight sorters re-sealed every sack in the dark. Twelve slips per sack, twelve kinds of slip. Click either twin; arrows + Enter work too. H hint, L loupe, N next, 1–8 accuse.</p>
+  </aside>
+</main>
+<script src="src/main.js"></script>
+</body></html>
